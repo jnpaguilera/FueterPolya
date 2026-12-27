@@ -1,0 +1,13 @@
+import FueterPolya.Defs
+import FueterPolya.Basic
+import FueterPolya.Cantor
+import FueterPolya.RationalDescent
+import FueterPolya.Affine
+import FueterPolya.LowDegree
+import FueterPolya.Progression
+import FueterPolya.Quadratic.Main
+import FueterPolya.Reduction
+import FueterPolya.DegreeThree.Main
+import FueterPolya.DegreeFive.Main
+import FueterPolya.Odd.Main
+import FueterPolya.Summary
